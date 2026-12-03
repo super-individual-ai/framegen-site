@@ -39,7 +39,7 @@ python3 -m http.server 4178 --bind 127.0.0.1
 - 新增双语 `rife-mac/` 与 `lossless-scaling-mac/` 专题，沿用现有教程版式，说明 RIFE 设置和官方资料支持的客观对比。动画补帧专题待有可展示素材和实测依据后再发布。
 - `styles.css`：浅色和深色主题，桌面端和移动端样式。
 - `assets/openduckframe-library.webp`：v0.1.0 技术库实机截图，属于旧版界面。页面说明须保留“v0.1.0 旧版”标注，不能当作当前界面；有新的实机截图前不要改成当前版本号。
-- `assets/media/hero.mp4`：首屏示意动画；`assets/media/promo-web-v3.mp4`：网页使用的 52 秒宣传片；`promo-v2.mp4` 保留为原始版本。
+- `assets/media/hero-0.8.0.mp4`：首屏示意动画（0.8.0 工作台，8 秒循环，16:9）；`assets/media/promo-0.8.0.mp4`：网页使用的 58 秒宣传片（0.8.0 版）；`promo-v2.mp4` 保留为上一版原始文件。
 - `assets/media/*.webp`：网页使用的场景卡片配图，均为示意图；原始 JPG 保留。
 - `assets/icon.png`、`favicon.png`、`og.jpg`：图标和分享卡片。
 
@@ -107,7 +107,7 @@ python3 scripts/stage-release.py --output /absolute/private/runtime/releases/rel
 - `performance_http.py` 与 `server.py` 一起放在服务目录，不放进公开目录。它为 MP4 提供字节范围读取，让未命中缓存的视频也能按需播放和拖动进度。运行 `python3 scripts/check-performance.py` 检查范围响应、缓存策略与规范重定向。
 - 中文、英文首页与指南允许 Cloudflare 缓存 5 分钟，浏览器每次重新验证；Cloudflare 的 Cache Rule 只对正式域名的这些公开路径及 GET/HEAD 生效，并遵循源站缓存标头。反馈表单、API 和错误响应不缓存。修改页面后，最多约 5 分钟刷新边缘缓存；需要立即更新时，在 Cloudflare 按 URL 清除对应页面。
 - 静态资源在源站声明浏览器缓存 1 小时、边缘缓存 1 天（Cloudflare 现有浏览器 TTL 设置可能延长客户端缓存）；替换资源时更新 URL。首页脚本使用查询版本号，图片和宣传片使用独立文件名，避免新 HTML 误用旧缓存。
-- 网页宣传片使用 `assets/media/promo-web-v3.mp4`（1080p、60 fps、52 秒），保留原始 `promo-v2.mp4`。宣传片和封面在点击观看时才加载，页面下方的场景图按需加载；新增 WebP 文件需随页面发布。
+- 网页宣传片使用 `assets/media/promo-0.8.0.mp4`（1080p、60 fps、58 秒），保留上一版原始 `promo-v2.mp4`。宣传片和封面在点击观看时才加载，页面下方的场景图按需加载；新增 WebP 文件需随页面发布。
 
 ## 用户反馈
 
