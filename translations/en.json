@@ -136,5 +136,5 @@
   "guideCompareBody": "Compare documented platforms and use cases without assuming equivalent compatibility, quality or latency.",
   "footAnalytics": "Website analytics",
   "q11": "Can an upgrade ask for permission again?",
-  "a11": "Not from 0.8.2. Every community build is signed with the same certificate, so Screen Recording and Accessibility access carry over to later updates. Updating from 0.8.1 or earlier to 0.8.2 asks one last time; follow the system prompt in Privacy & Security. Ordinary local video playback does not need Screen Recording permission."
+  "a11": "Not from 0.8.2. Every community build is signed with the same certificate, so Screen Recording and Accessibility access carry over to later updates. Updating from 0.8.1 or earlier to 0.8.2 may ask one last time for the access you use; follow the system prompt in Privacy & Security. Ordinary local video playback does not need Screen Recording permission."
 }
