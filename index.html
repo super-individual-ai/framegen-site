@@ -65,7 +65,7 @@
       "operatingSystem": "macOS 14 or later",
       "processorRequirements": "Apple silicon",
       "softwareRequirements": "Apple 原生插帧和超分需要受支持的 macOS 版本、硬件与输入。",
-      "softwareVersion": "0.8.1",
+      "softwareVersion": "0.8.2",
       "featureList": [
         "实时补帧（视频插帧）",
         "实时超分辨率",
@@ -348,7 +348,7 @@
         <div class="release-head">
           <img src="assets/icon-128.webp" alt="" width="64" height="64">
           <div>
-            <h3>OpenDuckFrame <span data-version>0.8.1</span></h3>
+            <h3>OpenDuckFrame <span data-version>0.8.2</span></h3>
             <p data-i18n="reqs">macOS 14 或更高 · Apple 芯片的 Mac</p>
           </div>
           <a class="btn solid" href="https://github.com/Jun-Rex/OpenDuckFrame/releases/latest/download/OpenDuckFrame.dmg" data-link="dmg"><span data-i18n="downloadDmg">下载 .dmg</span></a>
@@ -361,9 +361,9 @@
         <div class="notes">
           <h4 data-i18n="notesTitle">这一版有什么</h4>
           <ul>
-            <li data-i18n="n1">修复 Apple 低延迟在一些窗口和屏幕尺寸下一帧也补不出来：宽或高不是 16 的倍数的窗口，以及 16:10 的屏幕（比如 1920×1200）。现在开始前先试补一帧，这个尺寸不行就自动换成能用的尺寸。</li>
-            <li data-i18n="n2">显示器关着或不回报画面显示时间时（比如没接显示器的 Mac、虚拟屏），补帧画面不再一直是黑的；帧率读数里“呈现”显示为“—”。</li>
-            <li data-i18n="n3">工作台“输入源”“技术库”两页在默认窗口宽度下不再被裁掉两边；英文界面的页面切换和设置按钮不再被收进“»”菜单。</li>
+            <li data-i18n="n1">以后更新不用再重新授权：从这一版起，每一版都用同一张证书签名，更新后屏幕录制和辅助功能权限会保留。</li>
+            <li data-i18n="n2">从 0.8.1 或更早版本升级到 0.8.2 时，用到的权限可能还要最后再授予一次，之后的更新就不用了。</li>
+            <li data-i18n="n3">修复 macOS 15.2 以下的系统选了窗口后仍显示“未选择来源”、“指定窗口增强”点不了的问题；macOS 14 到 15.1 现在也能正常选窗口和显示器开始增强。</li>
             <li data-i18n="n4">0.6.2 及更早的版本收不到这次的自动更新提示，请在这里手动下载一次安装包覆盖安装。</li>
           </ul>
           <h4 data-i18n="limitsTitle">已知限制</h4>
@@ -471,6 +471,6 @@
   <form method="dialog"><button class="close" aria-label="关闭" data-i18n-aria="ariaClose">×</button></form>
 </dialog>
 
-<script src="main.js?v=20261203-v081"></script>
+<script src="main.js?v=20261204-v082"></script>
 </body>
 </html>
