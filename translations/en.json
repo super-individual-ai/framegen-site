@@ -77,9 +77,9 @@
   "s3d": "Open File › Quality Workbench, configure enhancement, press Delayed enhancement, then focus your target window. Enhancement starts when the countdown ends. Settings allow 1–20 seconds; the default is 3.",
   "notesTitle": "In this version",
   "limitsTitle": "Known limits",
-  "n1": "Apple low latency no longer fails to generate any frames at some window and display sizes: windows whose width or height is not a multiple of 16, and 16:10 displays such as 1920×1200. Each size is now checked with one real frame first, and a size that fails gives way to one that works.",
-  "n2": "On a display that reports no presentation time, such as a Mac with its monitor off or a virtual display, enhanced output no longer stays black. The presented FPS shows “—” there.",
-  "n3": "The Input and Library pages are no longer clipped at the default window width, and in English the page switcher and Settings no longer move into the “»” menu.",
+  "n1": "No more re-granting permissions after updates: every build from this version on is signed with the same certificate, so Screen Recording and Accessibility access carry over.",
+  "n2": "Updating from 0.8.1 or earlier to 0.8.2 may ask one last time for the access you use; later updates will not.",
+  "n3": "On macOS earlier than 15.2, choosing a window no longer leaves the workbench at “No source” with Enhance Selected Window disabled; windows and displays can now be chosen and enhanced on macOS 14 to 15.1.",
   "n4": "Versions 0.6.2 and earlier will not be offered this update automatically. Download the installer here once and replace the app.",
   "l1": "Frame generation adds latency, which varies with engine, resolution and quality settings. Compare original and enhanced output for latency-sensitive use.",
   "l2": "Resizing, fullscreen transitions and occlusion can affect source capture. If needed, reselect the source and compare normal window mode.",
@@ -136,5 +136,5 @@
   "guideCompareBody": "Compare documented platforms and use cases without assuming equivalent compatibility, quality or latency.",
   "footAnalytics": "Website analytics",
   "q11": "Can an upgrade ask for permission again?",
-  "a11": "Yes. This community build is ad-hoc signed, so macOS may ask for Screen Recording or Accessibility access again after an upgrade. Follow the system prompt in Privacy & Security. Ordinary local video playback does not need Screen Recording permission."
+  "a11": "Not from 0.8.2. Every community build is signed with the same certificate, so Screen Recording and Accessibility access carry over to later updates. Updating from 0.8.1 or earlier to 0.8.2 may ask one last time for the access you use; follow the system prompt in Privacy & Security. Ordinary local video playback does not need Screen Recording permission."
 }
